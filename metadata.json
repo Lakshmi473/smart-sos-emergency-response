@@ -1,0 +1,7 @@
+{
+  "name": "Smart SOS Emergency Response",
+  "description": "A web-based SOS system that captures user location to alert nearby hospitals and police stations in an emergency. This app simulates the response flow for demonstration purposes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
